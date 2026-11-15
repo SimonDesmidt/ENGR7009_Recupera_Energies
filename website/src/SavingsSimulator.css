@@ -1,6 +1,8 @@
 .simulator {
-  background: #f7faf9;
-  color: #102b34;
+  --sim-primary: #102B46;
+  --sim-secondary: #176A96;
+  --sim-accent: #38B6D8;
+  background-color: #EAF6FA;
   padding: 90px 7%;
 }
 
@@ -16,7 +18,7 @@
 }
 
 .sim-header p {
-  color: #64797d;
+  color: #526C7D;
   line-height: 1.7;
 }
 
@@ -36,16 +38,16 @@
 
 .mode-switch button {
   padding: 12px 18px;
-  color: #173b43;
+  color: #102B46;
   background: #ffffff;
-  border: 1px solid #bdd2ce;
+  border: 1px solid #C1DAE6;
   border-radius: 8px;
 }
 
 .mode-switch button.selected {
   color: #ffffff;
-  background: #147e6c;
-  border-color: #147e6c;
+  background: #176A96;
+  border-color: #176A96;
 }
 
 .mode-switch .reset-btn {
@@ -55,7 +57,7 @@
 .sim-inputs,
 .sim-results {
   background: white;
-  border: 1px solid #e1e9e8;
+  border: 1px solid #D4E6EE;
   border-radius: 14px;
   padding: 30px;
   min-width: 0;
@@ -65,7 +67,7 @@
   font-size: 18px;
   margin: 25px 0;
   padding-bottom: 12px;
-  border-bottom: 1px solid #e1e9e8;
+  border-bottom: 1px solid #D4E6EE;
 }
 
 .sim-inputs h3:first-child {
@@ -85,20 +87,20 @@
 }
 
 .slider-head strong {
-  color: #168e78;
+  color: #176A96;
   white-space: nowrap;
 }
 
 .slider-field input {
   width: 100%;
-  accent-color: #21b79a;
+  accent-color: #38B6D8;
   cursor: pointer;
 }
 
 .slider-field small {
   display: block;
   margin-top: 8px;
-  color: #7b9094;
+  color: #607D8B;
   font-size: 12px;
   line-height: 1.5;
 }
@@ -115,7 +117,7 @@
 
 .stat {
   padding: 22px;
-  background: #f2f7f6;
+  background: #EAF6FA;
   border-radius: 10px;
   display: flex;
   flex-direction: column;
@@ -125,7 +127,7 @@
 
 .stat > span {
   font-size: 13px;
-  color: #587176;
+  color: #526C7D;
 }
 
 .stat strong {
@@ -134,17 +136,17 @@
 }
 
 .stat small {
-  color: #789094;
+  color: #607D8B;
   line-height: 1.5;
 }
 
 .stat.accent {
-  background: #dff5ee;
-  border: 1px solid #21b79a;
+  background: #D9F1F8;
+  border: 1px solid #38B6D8;
 }
 
 .stat.accent strong {
-  color: #08765d;
+  color: #14577C;
 }
 
 .sim-warning {
@@ -158,7 +160,7 @@
 .chart-wrap {
   margin-top: 35px;
   padding-top: 25px;
-  border-top: 1px solid #e1e9e8;
+  border-top: 1px solid #D4E6EE;
 }
 
 .chart-wrap h3 {
@@ -167,13 +169,13 @@
 
 .assumptions {
   margin-top: 30px;
-  color: #829498;
+  color: #607D8B;
   font-size: 12px;
   line-height: 1.7;
 }
 
 .assumptions h3 {
-  color: #173b43;
+  color: #102B46;
   font-size: 15px;
 }
 
@@ -210,7 +212,7 @@
   display: block;
   margin-bottom: 10px;
 
-  color: #173b43;
+  color: #102B46;
 
   font-size: 14px;
   font-weight: 700;
@@ -230,20 +232,20 @@
 
   padding: 12px 8px;
 
-  color: #173b43;
+  color: #102B46;
   background: #ffffff;
-  border: 1px solid #bdd2ce;
+  border: 1px solid #C1DAE6;
   border-radius: 8px;
 }
 
 .preset-button:hover {
-  border-color: #159c83;
+  border-color: #176A96;
 }
 
 .preset-button.selected {
   color: #ffffff;
-  background: #147e6c;
-  border-color: #147e6c;
+  background: #176A96;
+  border-color: #176A96;
 }
 
 .preset-button small {
@@ -256,21 +258,21 @@
   gap: 7px;
   margin: 4px 0 24px;
   padding: 15px;
-  color: #577176;
-  background: #f0f6f4;
-  border: 1px solid #d7e6e2;
+  color: #526C7D;
+  background: #EAF6FA;
+  border: 1px solid #D4E6EE;
   border-radius: 9px;
   font-size: 12px;
 }
 
 .simple-estimates strong {
-  color: #173b43;
+  color: #102B46;
   font-size: 13px;
 }
 
 .preset-note {
   margin: -12px 0 24px;
-  color: #72898c;
+  color: #607D8B;
   font-size: 12px;
 }
 
@@ -279,3 +281,17 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Workbook-driven simulator additions */
+.sim-toggle { margin: 12px 0 26px; padding: 16px; background: #EAF6FA; border: 1px solid #D4E6EE; border-radius: 9px; }
+.sim-toggle label { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; color: #102B46; }
+.sim-toggle input { accent-color: #176A96; width: 18px; height: 18px; }
+.sim-toggle small { display: block; margin-top: 8px; color: #607D8B; line-height: 1.5; }
+.sim-inputs .preset-note { line-height: 1.6; }
+.sim-results .stat-grid { align-items: stretch; }
+
+/* Accessible brand-colour interaction states */
+.mode-switch button:hover, .preset-button:hover { border-color: #176A96; }
+.mode-switch button:focus-visible, .preset-button:focus-visible, .slider-field input:focus-visible, .sim-toggle input:focus-visible { outline: 3px solid #38B6D8; outline-offset: 3px; }
+.sim-results .stat strong { color: #102B46; }
+.sim-results .stat.accent strong { color: #14577C; }

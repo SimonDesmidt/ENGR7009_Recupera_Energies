@@ -1,7 +1,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
-n = 7
+n = 6
 months = 12*n
 growth = 0.30
 
